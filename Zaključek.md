@@ -1,1 +1,1 @@
-/
+Problem, ki ga rešuje ta storitev je precej enostaven. Kljub temu pa je vseeno *full-stack* storitev, pri kateri sem se veliko naučil. Največji poudarek seminarja je bilo razumevanje modularnih aplikacij, kjer posamezne komponente med seboj komunicirajo preko REST APIja. Pri razvoju sem se naučil precej o REST API standardu in on komunikaciji med aplikacijami!
